@@ -12,3 +12,13 @@ Total of 22032 lemmata end in -ω and have no gender tag.
 - 2422 -ιζω verbs
 - 356 -νυμι verbs
 
+ ("vowelverb", 2303)
+ ("liquidverb", 2590)
+ ("stopverb", 2750)
+ ("contractverb", 9517)
+ ("izwverb", 2422)
+ ("sigmaverb", 2444)
+ ("numiverb", 355)
+ ("irregmiverb", 489)
+ ("irregomega", 38)
+
