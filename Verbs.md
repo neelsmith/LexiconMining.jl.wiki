@@ -1,7 +1,7 @@
 
 ## Distribution of some regular types
 
-Total of 22259 lemmata end in -ω.
+Total of 22032 lemmata end in -ω and have no gender tag.
 
 - 2775 have stem ending in a stop (βπφδτθγκχ).  (Need to filter out -γ[γκχ])
 - 2613 have stem ending in a liquid (λρμν)
